@@ -1,57 +1,82 @@
 <div align="center">
 
-# Hi there 👋 I'm Shehab Salem ALthifany
+# 👋 Hi, I'm Shehab ALthifany
 
-### Backend Developer | Laravel Developer | Flutter Developer | AI Enthusiast
+### Backend Developer • Laravel Engineer • Flutter Developer • AI Enthusiast
 
-Building scalable backend systems, RESTful APIs, and AI-powered applications.
+<p>
+I build scalable backend systems, secure REST APIs, and AI-powered applications with clean architecture and maintainable code.
+</p>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Backend+Developer;Laravel+Developer;RESTful+API+Developer;Flutter+Developer;AI+Enthusiast;Computer+Science+Student" />
+<p>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&center=true&vCenter=true&width=800&lines=Backend+Developer;Laravel+Specialist;RESTful+API+Developer;Flutter+Developer;AI+Enthusiast;Computer+Science+Student" />
+</p>
+
+<p>
+<a href="mailto:shehapsalem9@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/She6habAlthifany">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</p>
 
 </div>
 
 ---
 
-# 👨‍💻 About Me
+# 💡 About Me
 
-I'm a **Backend Developer** passionate about building scalable, secure, and high-performance applications.
+I'm a Backend Developer passionate about building reliable software that solves real-world problems.
 
-I specialize in designing backend architectures using **Laravel**, building RESTful APIs, database design, authentication systems, and third-party integrations.
+My primary expertise is Laravel backend development, API architecture, authentication systems, database design, and scalable application development.
 
-Besides backend development, I also have experience in **Flutter**, **Artificial Intelligence**, **Computer Vision**, and modern software engineering practices.
+Beyond backend engineering, I enjoy developing Flutter applications and integrating Artificial Intelligence into practical products such as OCR, Computer Vision, and intelligent mobile applications.
 
-Currently pursuing a **Bachelor's Degree in Computer Science** while continuously improving my backend engineering skills.
+I'm always focused on writing clean, maintainable code and continuously learning modern technologies.
 
 ---
 
-# 🚀 Tech Stack
+# 🚀 Current Focus
 
-## Backend
+- 🔹 Building scalable Laravel Backends
+- 🔹 Designing RESTful APIs
+- 🔹 AI-powered Applications
+- 🔹 Flutter Mobile Apps
+- 🔹 Software Architecture
+- 🔹 Performance Optimization
 
-![Laravel](https://img.shields.io/badge/Laravel-red?style=for-the-badge&logo=laravel)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=jsonwebtokens)
+---
 
-## Mobile
+# 🛠 Tech Stack
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase)
+### Backend
 
-## Databases
+<p>
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
-![Firebase](https://img.shields.io/badge/Firestore-FFCA28?style=for-the-badge&logo=firebase)
+<img src="https://skillicons.dev/icons?i=laravel,php,nodejs,mysql,mongodb,firebase"/>
 
-## Frontend
+</p>
 
-![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css)
+### Mobile
 
-## AI
+<p>
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase"/>
+
+</p>
+
+### Frontend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=html,css,js,tailwind"/>
+
+</p>
+
+### AI
 
 - Machine Learning
 - Computer Vision
@@ -59,136 +84,156 @@ Currently pursuing a **Bachelor's Degree in Computer Science** while continuousl
 - OCR
 - Image Classification
 
-## Tools
+### Tools
 
-Git • GitHub • Docker • Linux • Postman
+<p>
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,docker,linux,vscode"/>
+
+</p>
 
 ---
 
-# 📌 Featured Projects
+# 🌟 Featured Projects
 
-## 🏛 AI-Powered Yemeni History Platform
+## 🇾🇪 AI-Powered Yemeni Heritage Platform
 
-- Flutter Application
-- OCR for Musnad Script Recognition
+An intelligent platform preserving Yemeni heritage using AI technologies.
+
+**Highlights**
+
+- OCR for Ancient Musnad Script
 - AI Integration
-- Augmented Reality Features
-
----
-
-## 🏝 Tourism Mobile Application
-
-- Flutter
-- Firebase
-- Booking System
-- AI Chatbot
-- Voice Interaction
-
----
-
-## 💰 Smart Accounting System
-
-- Laravel
-- MySQL
-- Financial Reports
-- Scalable Backend
-
----
-
-## ⚽ Sports Matches Platform
-
-- Laravel REST APIs
-- Firebase Notifications
-- MySQL
-- Authentication
-- Teams & Leagues Management
+- Flutter Application
+- Augmented Reality
 
 ---
 
 ## 🎬 Movie & Anime Streaming Platform
 
-Currently building a scalable streaming backend using Laravel.
+Currently building a production-ready streaming platform.
 
-Features:
+**Features**
 
-- REST APIs
+- Laravel Backend
 - Authentication
 - Watch History
 - Favorites
-- Subscriptions
+- Subscription System
 - Media Management
 - Admin Dashboard
+- Scalable Database Design
+
+---
+
+## ⚽ Sports Matches Platform
+
+Backend system for managing sports competitions.
+
+- REST APIs
+- MySQL
+- Firebase Notifications
+- Authentication
+- Teams & Leagues
 
 ---
 
 ## 🚚 Delivery Management System
 
-- Laravel Backend
+Backend APIs for delivery management.
+
 - Order Tracking
-- Firebase Notifications
-- Driver Management
+- Drivers Management
+- Notifications
+- Secure Authentication
 
 ---
 
 ## 🧵 Tailoring Factory System
 
-- Production Management
-- Inventory
+Production and inventory management system.
+
 - Orders
-- Role-Based Access Control
+- Inventory
+- Role Management
+- REST APIs
 
 ---
 
-## 🧠 Image Classification System
+## 💰 Smart Accounting System
 
-Built using CNN and Computer Vision techniques.
+Full-stack accounting solution.
+
+- Financial Reports
+- MySQL
+- Laravel
+- Scalable Architecture
 
 ---
 
 ## 🔐 Blockchain Certificate Verification
 
-Secure certificate verification system based on Blockchain concepts.
+Academic certificate verification using Blockchain concepts.
 
 ---
 
-# 📈 GitHub Stats
+## 🧠 Musnad OCR
 
-<p align="center">
+Deep Learning project for recognizing Ancient Yemeni Musnad script using Computer Vision.
+
+---
+
+# 📊 GitHub Analytics
+
+<div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=She6habAlthifany&show_icons=true&theme=tokyonight&hide_border=true"/>
 
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=She6habAlthifany&layout=compact&theme=tokyonight&hide_border=true"/>
 
-</p>
+</div>
 
 ---
 
-# 🔥 GitHub Streak
-
-<p align="center">
+<div align="center">
 
 <img src="https://streak-stats.demolab.com?user=She6habAlthifany&theme=tokyonight&hide_border=true"/>
 
-</p>
+</div>
+
+---
+
+# 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=She6habAlthifany&theme=tokyo-night&hide_border=true"/>
+
+</div>
+
+---
+
+# 🎓 Education
+
+🎓 Bachelor of Computer Science
+
+Sana'a University
 
 ---
 
 # 🌍 Languages
 
-- 🇸🇦 Arabic — Native
-- 🇺🇸 English — Advanced
+🇾🇪 Arabic — Native
+
+🇬🇧 English — Advanced
 
 ---
 
-# 📫 Contact Me
+# 📫 Let's Connect
 
-📧 Email
+📧 **Email**
 
 **shehapsalem9@gmail.com**
-
-📱 Phone
-
-**+967 770605716**
 
 📍 Sana'a, Yemen
 
@@ -196,8 +241,8 @@ Secure certificate verification system based on Blockchain concepts.
 
 <div align="center">
 
-### Thanks for visiting my profile ❤️
+### ⭐ Thanks for visiting my profile!
 
-⭐ Don't forget to check out my repositories!
+*"Great software is built with clean architecture, continuous learning, and attention to detail."*
 
 </div>
